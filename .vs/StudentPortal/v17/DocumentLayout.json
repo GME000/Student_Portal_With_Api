@@ -1,0 +1,478 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|f:\\fall-24\\.net\\mywork\\studentportal\\studentportal\\bll\\services\\stuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|solutionrelative:bll\\services\\stuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\bll\\services\\clsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|solutionrelative:bll\\services\\clsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\bll\\services\\attservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|solutionrelative:bll\\services\\attservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\bll\\services\\attendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|solutionrelative:bll\\services\\attendanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\bll\\services\\attendanceexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|solutionrelative:bll\\services\\attendanceexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\bll\\dtos\\attdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\attdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\dal\\repos\\attrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\attrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\dal\\repos\\repo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\repo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\dal\\migrations\\202501202233254_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\202501202233254_initdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\dal\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\dal\\repos\\strepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\strepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\dal\\models\\att.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|solutionrelative:dal\\models\\att.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F650A82A-6AAE-409E-BF89-E648658F70B3}|StudentPortal\\StudentPortal.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\studentportal\\controllers\\stucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F650A82A-6AAE-409E-BF89-E648658F70B3}|StudentPortal\\StudentPortal.csproj|solutionrelative:studentportal\\controllers\\stucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F650A82A-6AAE-409E-BF89-E648658F70B3}|StudentPortal\\StudentPortal.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\studentportal\\controllers\\clscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F650A82A-6AAE-409E-BF89-E648658F70B3}|StudentPortal\\StudentPortal.csproj|solutionrelative:studentportal\\controllers\\clscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F650A82A-6AAE-409E-BF89-E648658F70B3}|StudentPortal\\StudentPortal.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\studentportal\\controllers\\attendanceexportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F650A82A-6AAE-409E-BF89-E648658F70B3}|StudentPortal\\StudentPortal.csproj|solutionrelative:studentportal\\controllers\\attendanceexportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F650A82A-6AAE-409E-BF89-E648658F70B3}|StudentPortal\\StudentPortal.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\studentportal\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F650A82A-6AAE-409E-BF89-E648658F70B3}|StudentPortal\\StudentPortal.csproj|solutionrelative:studentportal\\controllers\\attendancecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F650A82A-6AAE-409E-BF89-E648658F70B3}|StudentPortal\\StudentPortal.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\studentportal\\controllers\\attcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F650A82A-6AAE-409E-BF89-E648658F70B3}|StudentPortal\\StudentPortal.csproj|solutionrelative:studentportal\\controllers\\attcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\dal\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|solutionrelative:dal\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\dal\\repos\\clsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\clsrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\dal\\models\\cls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|solutionrelative:dal\\models\\cls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\dal\\models\\stu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|solutionrelative:dal\\models\\stu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\dal\\context\\stdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|solutionrelative:dal\\context\\stdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|solutionrelative:bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\bll\\dtos\\studto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\studto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\bll\\dtos\\clsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFFCDC23-15E9-472F-9A60-8211AC86EB99}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\clsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F650A82A-6AAE-409E-BF89-E648658F70B3}|StudentPortal\\StudentPortal.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\studentportal\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{F650A82A-6AAE-409E-BF89-E648658F70B3}|StudentPortal\\StudentPortal.csproj|solutionrelative:studentportal\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\dal\\interface\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|solutionrelative:dal\\interface\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\dal\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}|DAL\\DAL.csproj|solutionrelative:dal\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "attService.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\Services\\attService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\attService.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\Services\\attService.cs",
+              "RelativeToolTip": "BLL\\Services\\attService.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAswFcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T13:34:15.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AttendanceExportService.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\Services\\AttendanceExportService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\AttendanceExportService.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\Services\\AttendanceExportService.cs",
+              "RelativeToolTip": "BLL\\Services\\AttendanceExportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T17:33:46.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StuService.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\Services\\StuService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\StuService.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\Services\\StuService.cs",
+              "RelativeToolTip": "BLL\\Services\\StuService.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAgwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T10:43:35.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\Configuration.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "DAL\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T22:28:20.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "202501202233254_initDB.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Migrations\\202501202233254_initDB.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\202501202233254_initDB.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Migrations\\202501202233254_initDB.cs",
+              "RelativeToolTip": "DAL\\Migrations\\202501202233254_initDB.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T22:33:39.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Repo.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Repos\\Repo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\Repo.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Repos\\Repo.cs",
+              "RelativeToolTip": "DAL\\Repos\\Repo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T22:04:11.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AttendanceService.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\Services\\AttendanceService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\AttendanceService.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\Services\\AttendanceService.cs",
+              "RelativeToolTip": "BLL\\Services\\AttendanceService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T16:28:20.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "clsService.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\Services\\clsService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\clsService.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\Services\\clsService.cs",
+              "RelativeToolTip": "BLL\\Services\\clsService.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAkwHwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T13:35:28.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "attDto.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\DTOs\\attDto.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\attDto.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\DTOs\\attDto.cs",
+              "RelativeToolTip": "BLL\\DTOs\\attDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T10:26:34.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "attREPO.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Repos\\attREPO.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\attREPO.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Repos\\attREPO.cs",
+              "RelativeToolTip": "DAL\\Repos\\attREPO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T22:00:39.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "stREPO.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Repos\\stREPO.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\stREPO.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Repos\\stREPO.cs",
+              "RelativeToolTip": "DAL\\Repos\\stREPO.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwC0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T22:00:01.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "att.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Models\\att.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\att.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Models\\att.cs",
+              "RelativeToolTip": "DAL\\Models\\att.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T21:01:23.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StuController.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\StudentPortal\\Controllers\\StuController.cs",
+              "RelativeDocumentMoniker": "StudentPortal\\Controllers\\StuController.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\StudentPortal\\Controllers\\StuController.cs",
+              "RelativeToolTip": "StudentPortal\\Controllers\\StuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T11:02:54.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "clsController.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\StudentPortal\\Controllers\\clsController.cs",
+              "RelativeDocumentMoniker": "StudentPortal\\Controllers\\clsController.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\StudentPortal\\Controllers\\clsController.cs",
+              "RelativeToolTip": "StudentPortal\\Controllers\\clsController.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAkwHAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T15:37:38.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AttendanceExportController.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\StudentPortal\\Controllers\\AttendanceExportController.cs",
+              "RelativeDocumentMoniker": "StudentPortal\\Controllers\\AttendanceExportController.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\StudentPortal\\Controllers\\AttendanceExportController.cs",
+              "RelativeToolTip": "StudentPortal\\Controllers\\AttendanceExportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T17:52:40.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AttendanceController.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\StudentPortal\\Controllers\\AttendanceController.cs",
+              "RelativeDocumentMoniker": "StudentPortal\\Controllers\\AttendanceController.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\StudentPortal\\Controllers\\AttendanceController.cs",
+              "RelativeToolTip": "StudentPortal\\Controllers\\AttendanceController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T16:31:24.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "attController.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\StudentPortal\\Controllers\\attController.cs",
+              "RelativeDocumentMoniker": "StudentPortal\\Controllers\\attController.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\StudentPortal\\Controllers\\attController.cs",
+              "RelativeToolTip": "StudentPortal\\Controllers\\attController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAgwE8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T13:44:49.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DataAccessFactory.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\DataAccessFactory.cs",
+              "RelativeDocumentMoniker": "DAL\\DataAccessFactory.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\DataAccessFactory.cs",
+              "RelativeToolTip": "DAL\\DataAccessFactory.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T20:40:58.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "clsREPO.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Repos\\clsREPO.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\clsREPO.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Repos\\clsREPO.cs",
+              "RelativeToolTip": "DAL\\Repos\\clsREPO.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA3wC0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T22:00:17.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "cls.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Models\\cls.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\cls.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Models\\cls.cs",
+              "RelativeToolTip": "DAL\\Models\\cls.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T21:01:50.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Stu.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Models\\Stu.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Stu.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Models\\Stu.cs",
+              "RelativeToolTip": "DAL\\Models\\Stu.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T21:00:53.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StDbContext.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Context\\StDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\Context\\StDbContext.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Context\\StDbContext.cs",
+              "RelativeToolTip": "DAL\\Context\\StDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T21:52:14.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\Class1.cs",
+              "RelativeDocumentMoniker": "BLL\\Class1.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\Class1.cs",
+              "RelativeToolTip": "BLL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T20:40:12.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StuDto.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\DTOs\\StuDto.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\StuDto.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\DTOs\\StuDto.cs",
+              "RelativeToolTip": "BLL\\DTOs\\StuDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T10:28:56.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "clsDto.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\DTOs\\clsDto.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\clsDto.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\BLL\\DTOs\\clsDto.cs",
+              "RelativeToolTip": "BLL\\DTOs\\clsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T10:28:16.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Web.config",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\StudentPortal\\Web.config",
+              "RelativeDocumentMoniker": "StudentPortal\\Web.config",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\StudentPortal\\Web.config",
+              "RelativeToolTip": "StudentPortal\\Web.config",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-01-21T14:11:09.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "DAL\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "DAL\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T22:24:12.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IRepo.cs",
+              "DocumentMoniker": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Interface\\IRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interface\\IRepo.cs",
+              "ToolTip": "F:\\Fall-24\\.Net\\Mywork\\StudentPortal\\StudentPortal\\DAL\\Interface\\IRepo.cs",
+              "RelativeToolTip": "DAL\\Interface\\IRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-20T21:59:38.608Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

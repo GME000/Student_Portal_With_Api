@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentPortal", "StudentPortal\StudentPortal.csproj", "{F650A82A-6AAE-409E-BF89-E648658F70B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{BFFCDC23-15E9-472F-9A60-8211AC86EB99}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F650A82A-6AAE-409E-BF89-E648658F70B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F650A82A-6AAE-409E-BF89-E648658F70B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F650A82A-6AAE-409E-BF89-E648658F70B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F650A82A-6AAE-409E-BF89-E648658F70B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BFFCDC23-15E9-472F-9A60-8211AC86EB99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFFCDC23-15E9-472F-9A60-8211AC86EB99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFFCDC23-15E9-472F-9A60-8211AC86EB99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFFCDC23-15E9-472F-9A60-8211AC86EB99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEFB2A9F-4FE2-436E-A650-B2F76DC3EC2D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {614B30DE-FE88-4139-A57D-BB6B07A5A856}
+	EndGlobalSection
+EndGlobal
